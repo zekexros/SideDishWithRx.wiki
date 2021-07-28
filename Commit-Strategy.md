@@ -3,8 +3,8 @@
 
 ### Commit Header
 
-- {commit header}: {git emoji} {commit title}
-- EX ) ✨ Something
+- {commit header}: {git emoji} {commit title} {(#issue number)}
+- EX ) ✨ Something(#1)
 
 
 ### Commit Body
